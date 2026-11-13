@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  user-select: none;
+}
+
+img {
+  user-select: none;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  width: 100%;
+  min-width: 1600px;
+  font-family: "Noto Sans KR", Arial, sans-serif;
+  color: #57618C;
+  line-height: 1.5;
+}
+
+.container {
+  width: 1600px;
+  padding: 0px 30px;
+  margin: auto;
+}
+
+/*header*/
+header {
+  width: 100%;
+  height: 100%;
+  min-height: 768px;
+  background: url(../images/main.png) center/cover no-repeat;
+}
+
+header nav {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header img {
+  display: block;
+}
+
+header .gnb {
+  display: flex;
+  gap: 20px;
+}
+
+header .gnb a {
+  display: block;
+  padding: 12px 24px;
+  border-radius: 50px;
+  background-color: transparent;
+  font-size: 16px;
+  font-weight: bold;
+  color: #0B1C48;
+}
+
+header .gnb a:hover {
+  background-color: #0E61EE;
+  color: #fff;
+}
+
+header .txt {
+  position: relative;
+  margin-top: 16vh;
+}
+
+header .txt::before {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 8px;
+  background-color: #0E61EE;
+}
+
+header h1 {
+  margin-top: 20px;
+  font-size: 60px;
+  color: #0B1C48;
+  line-height: 1.2;
+}
+
+header h1 span {
+  font-size: 80px;
+}
+
+header .txt p {
+  margin-top: 30px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header .txt a {
+  display: inline-flex;
+  padding: 14px 30px;
+  border-radius: 50px;
+  background-color: #0E61EE;
+  gap: 10px;
+  font-size: 20px;
+  color: #fff;
+  margin-top: 40px;
+}
+
+header .txt a:hover {
+  background-color: #093f9e;
+}
+
+/*commons*/
+section>.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+section h3 {
+  font-size: 24px;
+  color: #0B1C48;
+}
+
+section h4 {
+  font-size: 30px;
+  color: #0E61EE;
+  position: relative;
+}
+
+section h4::after {
+  content: "";
+  display: inline-block;
+  width: 90px;
+  height: 8px;
+  background-color: #0E61EE;
+  position: absolute;
+  top: 52%;
+  left: 60px;
+}
+
+section h1 {
+  font-size: 50px;
+  color: #0B1C48;
+}
+
+section h2 {
+  font-size: 24px;
+  color: #0B1C48;
+  margin-bottom: 20px;
+}
+
+section .txt p {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 20px 0 30px;
+}
+
+/*about*/
+.tags {
+  display: flex;
+  gap: 20px;
+}  
+
+.tags li {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0B1C48;
+  padding: 8px 20px;
+  background-color: #E4EEF8;
+  border-radius: 30px;
+}
+
+/*skills*/
+#skills {
+  margin-top: 60px;
+}
+
+#skills>.container {
+  background-color: #EEF2FD;
+  padding: 30px;
+  gap: 20px;
+  border-radius: 40px;
+  justify-content: center;
+}
+
+#skills .card-ui {
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px #c5d8f5;
+}
+
+#skills h3 {
+  margin: 15px 0;
+}
+
+#skills .card-ui p {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+#skills .card-ui .progress {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+#skills .card-ui .progress .bar {
+  width: 260px;
+  height: 16px;
+  border-radius: 16px;
+  background-color: #EEF2FD;
+}
+
+#skills .card-ui .progress .bar::before {
+  content: "";
+  display: block;
+  width: 80%;
+  height: 16px;
+  background-color: #0E61EE;
+  border-radius: 16px;
+}
+
+#skills .card-ui:nth-child(3) .progress .bar::before {
+  width: 85%;
+}
+
+#skills .card-ui .progress .percent {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0B1C48;
+}
+
+/*experience*/
+#experience .container {
+  padding: 30px;
+}
+
+#experience .list {
+  width: 1000px;
+  position: relative;
+}
+
+#experience .list li {
+  width: 100%;
+  padding: 18px 30px;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  border-radius: 30px;
+  background-color: #fff;
+  box-shadow: 0 0 20px rgba(197, 216, 245, 0.5);
+  margin-bottom: 10px;
+  position: relative;
+}
+
+#experience .list li>div:first-child {
+  margin-left: 100px;
+}
+
+#experience .list li .title {
+  width: 500px;
+}
+
+#experience .list p {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/*line*/
+#experience .list::before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 220px;
+  background-color: #B6C9F0;
+  left: 38px;
+  top: calc(50% - 110px);
+  z-index: 1;
+}
+
+/*dot*/
+#experience .list li:before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #0E61EE;
+  z-index: 2;
+}
+
+/*project*/
+#project .mySwiper {
+  width: 1100px;
+  border-radius: 30px;
+  box-shadow: 0 0 20px #c5d8f5;
+  margin-right:0;
+}
+
+.swiper-slide {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position:relative;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.swiper-slide .txt{
+  padding:40px;
+}
+.swiper-slide .txt h3 a{
+  color:#0B1C48;
+}
+.swiper-slide .txt h3 a:hover{
+  color:#0E61EE;
+  text-decoration: underline;
+}
+.swiper-slide .tags li {
+  font-size:16px;
+}
+.swiper-slide .txt > a{
+  position:absolute;
+  top:30px;
+  right:50px;
+  color:#0E61EE;
+}
+.swiper-slide .txt > a:hover{
+  color:tomato;
+}
+
+footer {
+  margin-top:80px;
+  background:url(../images/f-bg.png) center/cover no-repeat;
+}
+footer .container{
+  padding:140px 30px;
+  display:flex;
+  gap:100px;
+  align-items: center;
+  justify-content: center;
+}
+footer h1{
+  font-size:50px;
+  color:#eef2fd;
+  line-height:1.2;
+}
+footer h1 span{
+  color:#55b8ff;
+}
+
+footer .line{
+  width:3px; 
+  height:150px;
+  background-color:#eef2fd;
+}
+footer .contact{
+  display:flex;
+  align-items: center;
+  gap:100px;
+}
+footer .contact li{
+  font-size:18px;
+  color:#eef2fd;
+  display:flex;
+  align-items: center;
+  gap:40px;
+  margin-bottom:20px;
+}
+footer .contact li:last-child{
+  margin:0;
+}
+
+footer .contact a{
+  display:block;
+  color:#eef2fd;
+  padding:20px 50px;
+  border:2px solid #eef2fd;
+  border-radius: 50px;
+  font-size:18px;
+  display:flex;
+  align-items: center;
+  gap:20px;
+}
+footer .contact a:hover{
+  background-color:#eef2fd;
+  color:#0B1C48;
+}
+footer .contact a path{
+  stroke: #eef2fd;
+}
+footer .contact a rect{
+  fill: #eef2fd;
+}
+
+footer .contact a:hover path{
+  stroke: #0B1C48;
+}
+footer .contact a:hover rect{
+  fill: #0B1C48;
+}
